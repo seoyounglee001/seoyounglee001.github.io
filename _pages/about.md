@@ -16,6 +16,15 @@ selected_papers: true
 .selected-publications {
   margin-top: 0 !important;
 }
+
+.profile {
+  max-width: 150px;
+}
+
+.profile img {
+  width: 100%;
+  height: auto;
+}
 </style>
 
 Hi! My name is Seo-young Lee and I am a **postdoctoral researcher at A.J. Drexel Autism Institute**. I worked as a **Senior User Experience (UX) Manager at Samsung Life Insurance**. Also, I earned my **Ph.D. in Human-Centered Design** and **B.A. in Communication at Cornell University**.
