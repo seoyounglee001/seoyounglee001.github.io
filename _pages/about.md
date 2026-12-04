@@ -10,6 +10,10 @@ profile:
   image_circular: false
 
 selected_papers: true
+announcements:
+  enabled: true
+  scrollable: false
+  limit: 5
 ---
 
 <style>
