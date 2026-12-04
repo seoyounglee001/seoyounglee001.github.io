@@ -18,7 +18,7 @@ selected_papers: true
 }
 
 .profile {
-  max-width: 150px;
+  max-width: 170px;
 }
 
 .profile img {
