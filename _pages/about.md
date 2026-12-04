@@ -29,12 +29,17 @@ announcements:
   width: 100%;
   height: auto;
   more_info: |
-    <div style="text-align: center; font-size: 0.85rem; line-height: 1.4; margin-top: 8px;">
-      <a href="mailto:sl3979@drexel.edu">sl3979@drexel.edu</a><br>
-      <a href="https://scholar.google.com/citations?user=Fe8N_ZIAAAAJ">Google Scholar</a>
+    <div class="profile-links">
+      <a href="mailto:sl3979@drexel.edu" aria-label="Email" title="Email">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+      </a>
+      <a href="https://scholar.google.com/citations?user=Fe8N_ZIAAAAJ" aria-label="Google Scholar" title="Google Scholar">
+        <i class="ai ai-google-scholar" aria-hidden="true"></i>
+      </a>
     </div>
 }
 </style>
+
 
 Hi! My name is Seo-young Lee and I am a **postdoctoral researcher at A.J. Drexel Autism Institute**. I worked as a **Senior User Experience (UX) Manager at Samsung Life Insurance**. Also, I earned my **Ph.D. in Human-Centered Design** and **B.A. in Communication at Cornell University**.
 
