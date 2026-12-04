@@ -31,7 +31,7 @@ announcements:
   more_info: |
     <div style="text-align: center; font-size: 0.85rem; line-height: 1.4; margin-top: 8px;">
       <a href="mailto:sl3979@drexel.edu">sl3979@drexel.edu</a><br>
-      <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a>
+      <a href="https://scholar.google.com/citations?user=Fe8N_ZIAAAAJ">Google Scholar</a>
     </div>
 }
 </style>
