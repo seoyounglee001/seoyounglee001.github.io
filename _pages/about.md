@@ -8,6 +8,8 @@ profile:
   align: right
   image: 7714.png
   image_circular: false
+
+selected_papers: true
 ---
 
 <style>
@@ -23,7 +25,3 @@ My research examines how **emerging technologies shape human collaboration in he
 
 
 For research collaborations or other academic opportunities, please feel free to reach out to me at **seoyoung.lee410@gmail.com**
-
-## Selected publications
-
-{% bibliography --query @*[selected=true] %}
