@@ -42,8 +42,6 @@ Hi! My name is Seo-young Lee and I am a **postdoctoral researcher at A.J. Drexel
 My research examines how **emerging technologies shape human collaboration in healthcare**. I also investigate **how human-centered technologies can empower underserved populations, particularly autistic children and their families**, by considering the broader social ecosystems in which these technologies are used.
 
 
-For research collaborations or other academic opportunities, please feel free to reach out to me at **sl3979@drexel.edu**
-
 <section id="about-publications" markdown="1">
 
 ## Publications
