@@ -17,9 +17,9 @@ announcements:
 ---
 
 <style>
-.selected-publications {
+/* .selected-publications {
   margin-top: 0 !important;
-}
+} */
 
 .profile {
   max-width: 170px;
@@ -37,6 +37,36 @@ announcements:
         <i class="ai ai-google-scholar" aria-hidden="true"></i>
       </a>
     </div>
+}
+
+.profile {
+  position: relative;
+}
+
+.profile-links {
+  position: absolute;
+  top: 0;
+  right: calc(100% + 8px);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-links a {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  font-size: 17px;
+}
+
+@media (max-width: 767px) {
+  .profile-links {
+    position: static;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 6px;
+  }
 }
 </style>
 
