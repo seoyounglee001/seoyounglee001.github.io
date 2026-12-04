@@ -65,7 +65,7 @@ announcements:
 Hi! My name is Seo-young Lee and I am a **postdoctoral researcher at A.J. Drexel Autism Institute**. I worked as a **Senior User Experience (UX) Manager at Samsung Life Insurance**. Also, I earned my **Ph.D. in Human-Centered Design** and **B.A. in Communication at Cornell University**.
 
 
-My research examines how **emerging technologies shape human collaboration in healthcare**. I also investigate **how human-centered technologies can empower underserved populations, particularly autistic children and their families**, by considering the broader social ecosystems in which these technologies are used.
+My research examines how **emerging technologies shape human collaboration in healthcare**. I also **design human-centered technologies to empower underserved populations, particularly autistic children and their families**, by understanding the broader social ecosystems in which these technologies are used.
 
 
 For research collaborations or other academic opportunities, please email me at [sl3979@drexel.edu](mailto:sl3979@drexel.edu). You can find my publications on [Google Scholar](https://scholar.google.com/citations?user=Fe8N_ZIAAAAJ).
