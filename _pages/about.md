@@ -14,7 +14,6 @@ announcements:
   enabled: true
   scrollable: false
   limit: 5
-social: true
 ---
 
 <style>
@@ -29,6 +28,11 @@ social: true
 .profile img {
   width: 100%;
   height: auto;
+  more_info: |
+    <div style="text-align: center; font-size: 0.85rem; line-height: 1.4; margin-top: 8px;">
+      <a href="mailto:sl3979@drexel.edu">sl3979@drexel.edu</a><br>
+      <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a>
+    </div>
 }
 </style>
 
