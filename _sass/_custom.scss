@@ -16,3 +16,13 @@
   width: 175px !important;
   height: auto !important;
 }
+
+html:not([data-theme="dark"]) {
+  --global-theme-color: #0056b3;
+  --global-hover-color: #004494;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #82b8ff;
+  --global-hover-color: #a8cfff;
+}
